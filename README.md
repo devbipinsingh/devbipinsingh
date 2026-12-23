@@ -1,12 +1,14 @@
 # Hi, I'm Bipin Singh 👋
 
-I build native Android apps with Kotlin and Jetpack Compose. Most of them work fully offline.
+I'm a mobile app developer. I build with Flutter, and natively for Android with Kotlin and Jetpack Compose.
+
+**[See my portfolio website →](https://devbipinsingh.github.io/)**
 
 <p align="center">
   <img src="images/banner.png" alt="Screens from six of my Android apps" width="100%">
 </p>
 
-**Tech:** Kotlin · Jetpack Compose · Material 3 · Room · DataStore · Hilt · Coroutines/Flow · Google Play Billing
+**Tech:** Flutter · Kotlin · Jetpack Compose · Material 3 · Room · DataStore · Hilt · Coroutines/Flow · Google Play Billing
 
 Open a group, then tap an app to see its screenshots.
 
@@ -68,6 +70,6 @@ Everyday utilities that keep your data on the phone.
 
 </details>
 
-**Browser extension:** [JSONify-Pro](https://github.com/devbipinsingh/JSONify-Pro), a JSON formatter and validator for Chrome.
+**Chrome extensions, live in the Chrome Web Store:** [JSONify Pro](https://chromewebstore.google.com/detail/jsonify-pro/kopmggjinmebkfieacfeclliiklbhfnp), a JSON formatter and validator, and [SnapVault](https://chromewebstore.google.com/detail/blcefbdkfdobniejfpminapgefpldjop), a private screenshot and snippet saver.
 
 <sub>Most of my app code is in private repositories.</sub>
